@@ -1,0 +1,18 @@
+class Tv 
+{
+	String tvName;
+	int tvCost;
+	
+	Tv(String n, int a)
+	{
+		tvName=n;
+		tvCost=a;
+	}
+	public static void main(String[] args) 
+	{
+		Tv t1= new Tv("Sony",40000);
+		Tv t2= new Tv("Panasoic",50000);
+		System.out.println(t1.TvName+" "+t1.TvCost);
+		System.out.println(t2.TvName+" "+t2.TvCost);
+	}
+}

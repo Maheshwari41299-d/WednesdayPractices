@@ -1,0 +1,22 @@
+class Vehicle
+{
+	void auto()
+	{
+		System.out.println("Auto pet");
+	}
+}
+class User
+{
+	static void driverdetails(Drivers d1)
+	{
+	   d1.auto();	
+    }
+}
+class Uber
+{
+	public static void main(String[] args) 
+	{
+		Vehicle v= new Vehicle();
+		User.driverdetails(v);
+	}
+}

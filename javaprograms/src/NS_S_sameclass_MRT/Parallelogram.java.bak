@@ -1,0 +1,14 @@
+class Parallelogram 
+{
+	void area()
+	{
+		int b = 18;
+		int h = 7;
+		return b*h;
+	}
+	public static void main(String[] args) 
+	{
+		int x =new Parallelogram().area();
+		System.out.println(x);
+	}
+}

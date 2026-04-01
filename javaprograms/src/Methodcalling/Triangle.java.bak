@@ -1,0 +1,13 @@
+class Triangle 
+{
+	static double area()
+	{
+		int b =5;
+		int n = 6;
+		double r = 0.5*b*n;
+	}
+	public static void main(String[] args) 
+	{
+		area();
+	}
+}

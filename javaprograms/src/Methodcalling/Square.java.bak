@@ -1,0 +1,13 @@
+class Square 
+{
+	static void area()
+	{
+		int w =6;
+		double r = a*a;
+		System.out.println(r);
+	}
+	public static void main(String[] args) 
+	{
+		area();
+	}
+}

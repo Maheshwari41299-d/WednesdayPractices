@@ -1,0 +1,47 @@
+class Payment 
+{
+	void Paymentprocess()
+	{
+		System.out.println("Processing payment...");
+	}
+}
+class Creditcard extends Payment
+{
+	void Paymentprocess()
+	{
+		System.out.println("Credit card payment processing");
+	}
+}
+class Debitcard extends Payment
+{
+	void Paymentprocess()
+	{
+	   System.out.println(" Debit card payment processing");
+	}
+}
+class Upipayment extends Payment
+{
+	void Paymentprocess()
+	{
+		System.out.println("Upiayment is Processing");
+	}
+}
+class Amazon
+{
+	static void pay(Payment p)
+	{
+		p.Paymentprocess();
+	}
+}
+class Users3
+{
+    public static void main(String[] args) 
+	{
+	   	Creditcard c= new Creditcard();
+		Amazon.pay(c);
+		Debitcard d= new Debitcard();
+		Amazon.pay(d);
+		Upipayment u= new Upipayment();
+		Amazon.pay(u);
+	}
+}

@@ -1,0 +1,22 @@
+class Movies
+{
+	void leo()
+	{
+		System.out.println("LEO Movie");
+	}
+}
+class Users
+{
+	static void movierelease(vijaymovie m1)
+	{
+	   m1.leo();	
+    }
+}
+class Theaters
+{
+	public static void main(String[] args) 
+	{
+		vijaymovie m= new vijaymovie();
+		Users.movierelease(m);
+	}
+}
